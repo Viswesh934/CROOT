@@ -1,0 +1,34 @@
+{
+  "name": "croot-cron",
+  "version": "0.1.0",
+  "description": "Lightweight cron parsing and scheduling utilities.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./cron": "./src/CronParser.js",
+    "./job": "./src/CronJob.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "mocha \"src/test/**/*.test.js\"",
+    "prepare": "npm run build || echo no build step"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/youruser/croot-cron.git"
+  },
+  "keywords": ["cron", "scheduler", "job", "time"],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/youruser/croot-cron/issues"
+  },
+  "homepage": "https://github.com/youruser/croot-cron#readme",
+  "devDependencies": {
+    "mocha": "^10.0.0",
+    "chai": "^4.3.0"
+  }
+}
